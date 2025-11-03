@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Liên hệ - Trường Đại học Đại Nam</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Trường Đại học Đại Nam</h1>
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Trang chủ</a></li>
+        <li><a href="gioithieu.html">Giới thiệu</a></li>
+        <li><a href="#">Đào tạo</a>
+          <ul class="submenu">
+            <li><a href="#">Đại học</a></li>
+            <li><a href="#">Thạc sĩ</a></li>
+            <li><a href="#">Ngắn hạn</a></li>
+          </ul>
+        </li>
+        <li><a href="#">Sinh viên</a>
+          <ul class="submenu">
+            <li><a href="#">CLB</a></li>
+            <li><a href="#">Học bổng</a></li>
+            <li><a href="#">Việc làm</a></li>
+          </ul>
+        </li>
+        <li><a href="tintuc.html">Tin tức</a></li>
+        <li><a href="lienhe.html" class="active">Liên hệ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h2>Liên hệ với chúng tôi</h2>
+    <p>Nếu bạn có câu hỏi hoặc cần hỗ trợ, vui lòng điền thông tin vào biểu mẫu dưới đây:</p>
+
+    <form class="contact-form">
+      <label>Họ và tên</label>
+      <input type="text" placeholder="Nhập họ tên" required />
+
+      <label>Email</label>
+      <input type="email" placeholder="Nhập email" required />
+
+      <label>Chủ đề</label>
+      <input type="text" placeholder="Nhập chủ đề" required />
+
+      <label>Nội dung</label>
+      <textarea rows="5" placeholder="Nhập nội dung" required></textarea>
+
+      <button type="submit" class="btn">Gửi thông tin</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Trường Đại học Đại Nam. All rights reserved.</p>
+  </footer>
+</body>
+</html>

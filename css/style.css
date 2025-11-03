@@ -1,0 +1,171 @@
+/* ==== RESET ==== */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#f6f8fc;
+  color:#222;
+  line-height:1.6;
+}
+
+/* ==== HEADER ==== */
+header{
+  background:#ff6600;
+  color:#fff;
+  padding:15px 25px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  position:sticky;
+  top:0;
+  z-index:10;
+}
+.logo-area{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+.logo{
+  width:50px;
+  height:50px;
+  object-fit:contain;
+}
+
+/* ==== MENU ==== */
+nav ul{
+  list-style:none;
+  display:flex;
+  gap:20px;
+}
+.menu > li{
+  position:relative;
+}
+.menu a{
+  text-decoration:none;
+  color:#fff;
+  font-weight:bold;
+  padding:8px 12px;
+  display:block;
+  transition:0.2s;
+}
+.menu a:hover{
+  background:#cc5200;
+  border-radius:5px;
+}
+
+/* ==== DROPDOWN ==== */
+.submenu{
+  position:absolute;
+  top:100%;
+  left:0;
+  background:#fff;
+  color:#000;
+  min-width:160px;
+  display:none;
+  flex-direction:column;
+  border-radius:5px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+.submenu a{
+  color:#333;
+  padding:8px 12px;
+}
+.submenu a:hover{
+  background:#eee;
+}
+.menu li:hover > .submenu{
+  display:flex;
+}
+
+/* ==== HERO SECTION ==== */
+.hero{
+  background:url('campus.jpg') center/cover no-repeat;
+  padding:80px 20px;
+  text-align:center;
+  color:#fff;
+  background-color:#333;
+}
+.hero h2{
+  font-size:2.2rem;
+  margin-bottom:10px;
+}
+.hero p{
+  font-size:1.2rem;
+}
+
+/* ==== INTRO PAGE ==== */
+.container{
+  max-width:1000px;
+  margin:30px auto;
+  background:#fff;
+  padding:30px;
+  border-radius:8px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+.container h2{
+  color:#ff6600;
+  margin-bottom:10px;
+  font-size:1.6rem;
+}
+.container p,
+.container li{
+  font-size:1.05rem;
+  margin-bottom:10px;
+}
+.container ul{
+  padding-left:20px;
+  list-style:disc;
+}
+
+/* Table in intro page */
+table{
+  width:100%;
+  border-collapse:collapse;
+  margin-top:15px;
+}
+th, td{
+  border:1px solid #ccc;
+  padding:10px;
+  text-align:left;
+}
+th{
+  background:#ff6600;
+  color:#fff;
+}
+
+/* ==== FEATURES ==== */
+.features{
+  padding:40px 25px;
+  background:#fff;
+  max-width:1000px;
+  margin:20px auto;
+  border-radius:8px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+.features h3{
+  font-size:1.6rem;
+  margin-bottom:15px;
+  color:#ff6600;
+}
+.features ul{
+  list-style:disc;
+  padding-left:20px;
+}
+.features li{
+  margin-bottom:8px;
+  font-size:1.1rem;
+}
+
+/* ==== FOOTER ==== */
+footer{
+  background:#222;
+  color:#fff;
+  padding:18px;
+  text-align:center;
+  margin-top:30px;
+  font-size:0.95rem;
+}
